@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ASHA Desk
+GenericName=Remote Desktop
+Comment=Remote desktop powered by BloodDesk
+Exec=asha-desk
+Icon=computer
+Terminal=false
+Categories=Network;RemoteAccess;
+StartupNotify=true
